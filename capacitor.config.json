@@ -1,0 +1,9 @@
+{
+  "appId": "com.qbank.app",
+  "appName": "QBank",
+  "webDir": "www",
+  "server": {
+    "url": "https://qbankssnic.vercel.app",
+    "cleartext": false
+  }
+}

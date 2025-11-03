@@ -1,0 +1,40 @@
+node_modules/
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Capacitor / Ionic / Web
+www/
+android/
+.vscode/
+www/
+
+# Android
+/android/.gradle
+/android/.idea
+/android/local.properties
+/android/.cxx/
+/android/build/
+/android/app/build/
+**/build/
+*.iml
+/.caches/
+
+# Gradle
+.gradle/
+gradle-app.setting
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+*.keystore
+*.jks
+
+dist/
+.env
+.env.*
+*.keystore
